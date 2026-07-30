@@ -1,0 +1,19 @@
+recruiter_id,recruiter_name,company_id,company_name,job_id,posted_date,status,hired_date,applications_received
+R001,Anita Rao,C1,Altrodav Technologies,J101,2026-06-01,Filled,2026-06-10,8
+R001,Anita Rao,C1,Altrodav Technologies,J102,2026-06-05,Filled,2026-06-16,6
+R001,Anita Rao,C1,Altrodav Technologies,J103,2026-06-12,Open,,3
+R002,Vikram Shah,C1,Altrodav Technologies,J104,2026-06-14,Filled,2026-06-22,5
+R002,Vikram Shah,C1,Altrodav Technologies,J105,2026-06-20,Open,,2
+R003,Neha Kulkarni,C2,Bright Analytics,J201,2026-06-01,Open,,4
+R003,Neha Kulkarni,C2,Bright Analytics,J202,2026-06-05,Filled,2026-06-19,7
+R003,Neha Kulkarni,C2,Bright Analytics,J203,2026-06-09,Open,,1
+R004,Rahul Mehta,C2,Bright Analytics,J204,2026-06-15,Filled,2026-06-24,6
+R005,Sana Iyer,C3,Vertex Data Labs,J301,2026-06-02,Open,,5
+R005,Sana Iyer,C3,Vertex Data Labs,J302,2026-06-10,Filled,2026-06-20,4
+R005,Sana Iyer,C3,Vertex Data Labs,J303,2026-06-13,Filled,2026-06-23,3
+R006,Arjun Desai,C3,Vertex Data Labs,J304,2026-06-16,Open,,2
+R001,Anita Rao,C1,Altrodav Technologies,J106,2026-06-25,Filled,2026-07-02,9
+R003,Neha Kulkarni,C2,Bright Analytics,J205,2026-06-27,Filled,2026-07-05,10
+R005,Sana Iyer,C3,Vertex Data Labs,J305,2026-06-28,Filled,2026-07-04,6
+R002,Vikram Shah,C1,Altrodav Technologies,J107,2026-07-01,Filled,2026-07-09,7
+R004,Rahul Mehta,C2,Bright Analytics,J206,2026-07-02,Open,,2
